@@ -462,3 +462,7 @@ npm run pack:smoke
 
 - `quality.yml` runs build, tests, and pack smoke on PRs and `master` pushes.
 - `release.yml` publishes to npm on `v*` tags when `NPM_TOKEN` is set.
+
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=agent-docs), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
